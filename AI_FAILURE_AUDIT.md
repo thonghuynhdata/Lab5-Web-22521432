@@ -1,0 +1,2 @@
+# AI failure audit
+No failed generated snippet has been observed in live execution yet. Do not fabricate test results. Review risks: PDF uses inconsistent event names and consent signatures; implementation uses chat-message consistently and fails closed if consent does not return true. Browser WebMCP contract needs live verification. Demo clips are placeholders, not genuine telemetry. Record actual failures, root cause, fix and retest during local execution.

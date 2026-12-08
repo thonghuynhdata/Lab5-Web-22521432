@@ -1,0 +1,1 @@
+import {getAuth} from 'firebase-admin/auth';export async function verifyFirebaseToken(req,res,next){try{const token=req.headers.authorization?.match(/^Bearer (.+)$/)?.[1];if(!token)throw Error();req.user=await getAuth().verifyIdToken(token);next()}catch{res.status(401).json({error:'Unauthorized'})}}

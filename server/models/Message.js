@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';export const Message=mongoose.model('Message',new mongoose.Schema({roomId:{type:String,enum:['appeal','tactical'],required:true},senderUid:{type:String,required:true},senderName:{type:String,required:true},role:{type:String,default:'user'},text:{type:String,required:true,trim:true,maxlength:500}},{timestamps:true}));
